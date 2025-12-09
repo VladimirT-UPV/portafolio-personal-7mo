@@ -1,0 +1,86 @@
+* {
+    font-family: Nunito;
+}
+body{
+    background: linear-gradient(to top, #99ccff, #ccffff);
+}
+
+.info {
+    color: gray;
+}
+
+table,
+th,
+td {
+    border: 1px solid white;
+    border-collapse: separate;
+
+}
+
+th {
+    background-color: rgb(169, 168, 168);
+    width: 50px;
+    border-radius: 10px;
+    height: 30px;
+
+}
+
+td {
+    background-color: #96D4D4;
+    width: 50px;
+    height: 70px;
+    border-radius: 10px;
+    text-align: center;
+}
+header{
+    margin: 100px;
+}
+
+main{
+    margin-bottom: 50px;
+}
+
+.requisitos{
+    background-color: #A2CFFE;
+}
+.ingles{
+    background-color: #DCD0FF;
+}
+.web{
+    background-color: #ffdab9;
+}
+
+.void, .hora {
+    background-color: #cfcfc4;
+}
+
+.proyectos{
+    background-color: #fffacd;
+}
+.automatas{
+    background-color: #ffd1dc;
+}
+
+.liderazgo{
+background-color: #ff746c;}
+
+
+.nunito {
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+}
+
+img{
+    width: 150px;
+    height: 150px;
+    float: right;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+.tierra{
+    height: 50px;
+    color: brown;
+    background-color: #a18262;
+}

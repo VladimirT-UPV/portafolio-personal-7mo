@@ -1,0 +1,219 @@
+/*
+  Portafolio Web - Vladimir Torres
+  Estilo simple
+*/
+
+/* Estilos generales */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #333333;
+  line-height: 1.5;
+  background-color: #f8f8f8;
+}
+
+/* Estilos para los encabezados */
+h1, h2, h3 {
+  font-weight: 600;
+  color: #333333;
+}
+
+/* Estilo para la clase subtitulo-1 */
+.subtitulo-1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #555555;
+}
+
+/* Estilo para la clase parrafos */
+.parrafos {
+  font-size: 16px;
+  margin-bottom: 15px;
+  text-align: left;
+  color: #444444;
+}
+
+/* Contenedor principal */
+.contenedor-principal {
+  width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ---------------------- */
+/* ESTILOS DEL HEADER */
+/* ---------------------- */
+.cabecera {
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  padding: 15px 0;
+}
+
+.nombre-y-menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nombre-estudiante {
+  font-size: 28px;
+  color: #d67b95;
+}
+
+/* Menú de navegación */
+.lista-menu {
+  display: flex;
+  list-style: none;
+}
+
+.lista-menu li {
+  margin-left: 30px;
+}
+
+.enlace-menu {
+  text-decoration: none;
+  color: #333333;
+  font-weight: 500;
+  font-size: 16px;
+  padding: 5px 0;
+}
+
+.enlace-menu:hover {
+  color: #d67b95;
+}
+
+/* ---------------------- */
+/* ESTILOS DE LAS SECCIONES */
+/* ---------------------- */
+.seccion {
+  padding: 40px 0;
+}
+
+/* Sección de inicio/presentación */
+.inicio {
+  background-color: #ffffff;
+}
+
+.contenido-inicio {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.foto-perfil {
+  width: 300px;
+}
+
+.avatar {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #e8a2b5;
+}
+
+.texto-presentacion {
+  flex: 1;
+}
+
+/* Sección de habilidades/tecnologías */
+.habilidades {
+  background-color: #f9f9f9;
+}
+
+.area-tecnologias {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.tarjeta-tecnologia {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(232, 162, 181, 0.2);
+  width: 300px;
+}
+
+.nombre-tecnologia {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #d67b95;
+}
+
+.descripcion-tecnologia {
+  font-size: 15px;
+  color: #555555;
+}
+
+/* Sección de proyectos */
+.proyectos {
+  background-color: #ffffff;
+}
+
+.area-proyectos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.tarjeta-proyecto {
+  background-color: #f8f8f8;
+  border-radius: 8px;
+  padding: 25px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  border-left: 4px solid #e8a2b5;
+}
+
+.titulo-proyecto {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #333333;
+}
+
+.descripcion-proyecto {
+  margin-bottom: 20px;
+  font-size: 15px;
+  color: #555555;
+}
+
+.boton-ver {
+  display: inline-block;
+  background-color: #e8a2b5;
+  color: white;
+  padding: 8px 20px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.boton-ver:hover {
+  background-color: #d67b95;
+}
+
+/* ---------------------- */
+/* ESTILOS DEL FOOTER */
+/* ---------------------- */
+.pie-pagina {
+  background-color: #d67b95;
+  color: #ffffff;
+  padding: 30px 0;
+  text-align: center;
+}
+
+.pie-pagina .subtitulo-1 {
+  color: #ffffff;
+}
+
+.pie-pagina .parrafos {
+  color: #f8e1e7;
+}
